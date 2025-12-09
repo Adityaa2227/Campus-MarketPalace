@@ -1,0 +1,27 @@
+# Ignore Flutter/Mobile App Source
+lib/
+android/
+ios/
+linux/
+macos/
+test/
+pubspec.*
+*.iml
+.idea/
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Ignore Standard Logs/System
+*.log
+.DS_Store
+node_modules/
+.env
+
+# Keep Web and Server
+!web/
+!server/
+!README.md
+!.gitignore
